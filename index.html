@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JalRoyale - Premium Water Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background: #0077b6;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(to right, #00b4d8, #0077b6);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #0077b6;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Services */
+.services {
+    padding: 50px;
+    text-align: center;
+}
+
+.service-box {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 250px;
+    padding: 20px;
+    margin: 10px;
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+/* Contact */
+.contact {
+    padding: 50px;
+    background: #caf0f8;
+    text-align: center;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button.submit {
+    background: #0077b6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background: #03045e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>JalRoyale</h1>
+    <ul>
+        <li>Home</li>
+        <li>Services</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h2>Premium Water Bottle Filling & Designing</h2>
+    <p>Pure • Stylish • Reliable</p>
+    <button onclick="scrollToContact()">Contact Us</button>
+</section>
+
+<!-- Services -->
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+        <div class="box">
+            <h3>Water Filling</h3>
+            <p>High quality purified water bottle filling.</p>
+        </div>
+        <div class="box">
+            <h3>Custom Bottle Design</h3>
+            <p>Unique branding and label design for your business.</p>
+        </div>
+        <div class="box">
+            <h3>Bulk Supply</h3>
+            <p>Reliable delivery for events, shops and distributors.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Your Message"></textarea><br>
+    <button class="submit">Send Message</button>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 JalRoyale. All rights reserved.</p>
+</footer>
+
+<script>
+function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({behavior: "smooth"});
+}
+</script>
+
+</body>
+</html>
